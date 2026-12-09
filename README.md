@@ -57,7 +57,7 @@ def alarm_turn(turn_contexts: list[float], g: float, k: float = K_ALLOWANCE,
     return None
 ```
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/jobs-dark-3576f082.svg"><img src="assets/jobs-light-0b1ed4d4.svg" width="100%" alt="Project 02. J.O.B.S, Just One Built-In System · for Devs and POs. A VS Code cockpit where agents research, plan, build, test and refine, and every outward step waits for a person. Typescript · Rust."></picture>
+<a href="https://github.com/FilipeMLSilva/J.O.B.S"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/jobs-dark-e8fd09e8.svg"><img src="assets/jobs-light-f9159f89.svg" width="100%" alt="Project 02. J.O.B.S, Just One Built-In System · for Devs and POs. A VS Code cockpit where agents research, plan, build, test and refine, and every outward step waits for a person. Typescript · Rust."></picture></a>
 
 <a href="https://github.com/FilipeMLSilva/docsmith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/docsmith-dark-c6153f13.svg"><img src="assets/docsmith-light-36923876.svg" width="100%" alt="Project 03. Docsmith, documentation that knows what changed, drawn as an open book in one orange line with cyan dots rising out of it. Your agent writes the documents; a model-free CLI picks the files, checks the result and tells it what changed. Rust · Agent skill."></picture></a>
 
