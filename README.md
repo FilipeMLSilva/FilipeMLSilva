@@ -16,4 +16,6 @@ A code editor run by an AI assistant, V.I.S.I.O.N. You say what you want. It doe
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/me-create-phone-night.png"><source media="(max-width: 600px)" srcset="assets/me-create-phone-day.png"><source media="(prefers-color-scheme: dark)" srcset="assets/me-create-night.png"><img src="assets/me-create-day.png" width="100%" alt="1 Plan: decide before the code, not during it. 2 Build: each feature ships complete. 3 Test: machines prove it, people sign it off. 4 Optimize: every release adds stability. 5 Automate: oversight, not intervention."></picture>
 
+<a href="https://www.linkedin.com/in/filipe-silva-1aa13a219/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/me-talk-phone-night.png"><source media="(max-width: 600px)" srcset="assets/me-talk-phone-day.png"><source media="(prefers-color-scheme: dark)" srcset="assets/me-talk-night.png"><img src="assets/me-talk-day.png" width="100%" alt="Let's talk. Find me on LinkedIn."></picture></a>
+
 <p align="center"><sub>Engineered by Filipe, built by V.I.S.I.O.N.</sub></p>
